@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evangelio</title>
+    <style>
+        body {
+            background-image: url(/images/Vibes.jfif);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #676040;
+            padding: 20px 0;
+            text-align: center;
+            width: 100%;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .navigation a {
+            margin: 0 50px;
+            text-decoration: none;
+            font-size: 16px;
+            color: #d8dac5;
+            transition: color 0.3s;
+        }
+
+        .navigation a:hover {
+            color: #9bc79e;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            gap: 80px;
+        }
+
+        .left-container {
+            width: 60%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .left-container img {
+            width: 700px;
+            height: 650px;
+            object-fit: cover;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border: 1px solid rgb(255, 255, 255);
+        }
+
+        .right-container {
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .right-shadow {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+            background-color: #f5efdf;
+            border-radius: 10px;
+            width: max-content;
+            height: max-content;
+            box-sizing: border-box;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            background-color: #889475;
+            width: 400px;
+            height: 200px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border: 1px solid white;
+            border-radius: 10px;
+        }
+
+        .profile img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-right: 20px;
+            cursor: pointer;
+        }
+
+        .profile-info h1 {
+            margin: 0;
+            font-size: 22px;
+            color: #000;
+            margin-bottom: 10px;
+        }
+
+        .profile-info p,
+        .profile-info ul li {
+            font-size: 17px;
+            color: #000;
+        }
+
+        /* Info cards */
+        .motto,
+        .likes,
+        .dislikes,
+        .facts {
+            background-color: #889475;
+            width: 400px;
+            height: 200px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border: 1px solid white;
+            border-radius: 10px;
+        }
+
+        .motto p,
+        .likes p,
+        .dislikes p,
+        .facts p,
+        .facts ul li {
+            color: #000;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="navigation">
+        <a href="home.html"><b>Home</b></a>
+        <a href="hobbies.html"><b>Hobbies</b></a>
+        <a href="family.html"><b>Family</b></a>
+        <a href="about.html"><b>About</b></a>
+    </div>
+</header>
+
+<div class="container">
+    <div class="left-container">
+        <a href="/images/Me 1.jfif" target="_blank">
+            <img src="/images/Me 1.jfif" alt="Me 1">
+        </a>
+
+        <a href="/images/Me 2.jfif" target="_blank">
+            <img src="/images/Me 2.jfif" alt="Me 2">
+        </a>
+    </div>
+
+    <div class="right-container">
+        <div class="right-shadow">
+
+            <div class="profile">
+                <a href="images/Mepfp.jpg" target="_blank">
+                    <img src="images/Mepfp.jpg" alt="Profile Picture">
+                </a>
+                <div class="profile-info">
+                    <h1>Francheska Gaile Dela Cruz Evangelio</h1>
+                    <p>You can call me Cheska</p>
+                    <ul>
+                        <li>18</li>
+                        <li>Aquarius</li>
+                        <li>Female | she/her</li>
+                        <li>07 liner</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="motto">
+                <h4>My favorite motto in life</h4>
+                <h2><center>“I can do all things through Christ who strengthens me.”</center></h2>
+                <p><center>Philippians 4:13</center></p>
+            </div>
+
+            <div class="likes">
+                <h2>Likes</h2>
+                <ul>
+                    <li>Dogs</li>
+                    <li>Height activities (Zipline)</li>
+                    <li>Astronomy</li>
+                    <li>Travelling</li>
+                    <li>Cold weather</li>
+                </ul>
+            </div>
+
+            <div class="dislikes">
+                <h2>Dislikes</h2>
+                <ul>
+                    <li>Cheating</li>
+                    <li>Waiting</li>
+                    <li>Smoking</li>
+                    <li>Egotism</li>
+                    <li>Alcohol</li>
+                </ul>
+            </div>
+
+            <div class="facts">
+                <h2>Fun facts</h2>
+                <ul>
+                    <li>My favorite drinks are Lychee Mogu Mogu and Matcha.</li>
+                    <li>I'm not good at sports except chess.</li>
+                    <li>My taste in music changes all the time.</li>
+                    <li>I love taking photos of the sky whenever I can.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</div>
+</body>
+</html>
+
+ANOOO ITONG APAT NA .HTML LILIPAT KASAMA YONG FOLDER NA IMAGES (UNA LANG AH)

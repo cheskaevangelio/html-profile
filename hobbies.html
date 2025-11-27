@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Evangelio</title>
+    <style>
+        body {
+        background-image: linear-gradient(#f5efdf, #889475, #889475);
+        font-family: Arial, sans-serif;
+        color: #000000;
+        padding: 0;
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        }
+
+        header {
+            background-color: #676040;
+            padding: 20px 0;
+            text-align: center;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .navigation a {
+            margin: 0 50px;
+            text-decoration: none;
+            font-size: 16px;
+            color: #d8dac5;
+            transition: color 0.3s;
+        }
+
+        .navigation a:hover {
+            color: #9bc79e;
+        }
+
+        .heading {
+            color: #676040;
+            text-align: center;
+            margin-bottom: 10px;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .container {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            padding: 0 20px;
+        }
+        
+        .sidebar {
+            width: 200px;
+            background-color: #f5efdf;  
+            padding: 0 80px 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            height: 119vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .sidebar h3 {
+            font-size: 24px;
+            color: #676040;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .sidebar ul {
+            list-style-type: disc;
+            padding: 0;
+            margin: 0;
+            width: 100%;
+            align-items: center;
+            margin-top: 15px;
+        }
+
+        .sidebar ul li {
+            font-size: 16px;
+            color: #000000;
+            margin-bottom: 10px;
+            text-align: center;
+            padding: 8px 0;
+            transition: color 0.3s;
+        }
+
+        .sidebar img {
+            width: 300px;
+            height: auto;
+            object-fit: cover;
+            margin-top: 30px;
+            margin-bottom: 0px;
+        }
+
+        .content {
+            flex-grow: 1;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .grid-item {
+            background-color: #f5efdf;
+            padding: 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 500px;
+            margin-bottom: 30px;
+        }
+
+        .grid-item img {
+            width: 100%;
+            height: 70%;
+            object-fit: cover;
+            margin-bottom: 0px;
+        }
+
+        .grid-item h3 {
+            font-size: 24px;
+            color: #676040;
+            margin-top: 15px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .grid-item p {
+            font-size: 16px;
+            color: #020000;
+            flex-grow: 1;
+            display: flex;
+            align-items: flex-end;
+            margin-top: 0;  
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="navigation">
+            <a href="home.html"><b>Home</b></a>
+            <a href="hobbies.html"><b>Hobbies</b></a>
+            <a href="family.html"><b>Family</b></a>
+            <a href="about.html"><b>About</b></a>
+        </div>
+    </header>
+
+    <section class="heading">
+      <h1>MY HOBBIES</h1>
+    </section>
+
+    <div class="container">
+        <div class="sidebar">
+                <a href="images/Learn.jfif" target="_blank"> 
+                    <img src="images/Learn.jfif" alt="Learn"> 
+                </a>
+                <h3>Hobbies I Want To Learn And Try</h3>
+                <ul>
+                    <li>Playing instruments</li>
+                    <li>Crocheting</li>
+                    <li>Pottery</li>
+                    <li>Yoga</li>
+                    <li>Sports</li>
+                </ul>  
+        </div>
+
+        <section class="content">
+            <div class="content-grid">
+                <div class="grid-item">
+                    <img src="images/Books.jfif" alt="Books">
+                    <h3>Reading Books</h3>
+                    <p>During my Junior High School days, I found myself completely fixated on reading books. For four years, it became my own little world. Wherever I went, I always carried a book with me and was ready to read the moment boredom struck. I would often sit quietly in a corner, absolutely lost in the pages while everything else faded into the background. I also couldn’t go out without stopping by a bookstore just to buy a new book. Reading truly defined that stage of my life.</p>
+                </div>
+                <div class="grid-item">
+                    <img src="images/Games.jfif" alt="Games">
+                    <h3>Playing Games</h3>
+                    <p>Playing games is my reward to myself after a long, tiring day and heavy workload. It has been my stress reliever and my little solace where I can unwind, recharge and find comfort, even if only for a short while. Gaming didn’t just help me cope with stress but it also inspired me to pursue the IT field. It sparked a dream in me to one day create my own game, hoping that it would be something that could give others the same joy and escape that games have always given me.</p>
+                </div>
+                <div class="grid-item">
+                    <img src="images/Movies.jpg" alt="Movies">
+                    <h3>Watching Movies and TV Shows</h3>
+                    <p>Watching movies and TV shows has always been one of my favorite hobbies. It is my way of unwinding and reconnecting with myself, especially after a stressful or boring day. They also give me the chance to take a break for a while and dive into different stories, emotions, and perspectives. Whenever I am feeling down, I binge-watch my comfort movies, such as Karate Kid and Cars, as they never fail to lift my mood and remind me of the little joys in life.</p>
+                </div>
+                <div class="grid-item">
+                    <img src="images/Music.jfif" alt="Music">
+                    <h3>Listening to Music</h3>
+                    <p>Listening to music has always been a big part of my daily life. There is not a single day that I did not listen to music. It helps me relax and stay focused, especially when I am doing something important. Whether I am walking, studying, or just sitting quietly, having music play in the background makes everything feel better. Music has this unique way of comforting me and lifting my spirits.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
