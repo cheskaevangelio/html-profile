@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2025 Calendar</title>
+<style>
+    body { 
+      font-family: Arial, sans-serif; 
+      background-color: #88bd9e; 
+      margin: 0; 
+      padding: 0; 
+    }
+
+    .container { 
+      display: flex; 
+      height: 100vh; 
+      margin: 0; 
+      padding: 10px; 
+    }
+
+    .left-panel { 
+      width: 30%; 
+      position: relative; 
+      padding: 20px; 
+      box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1); 
+      margin-right: 10px; 
+      font-size: 14.4px; 
+      display: flex; 
+      flex-direction: column; 
+      justify-content: flex-start; 
+      align-items: center; 
+      height: 96%; 
+      text-align: center; 
+    }
+
+    .left-panel::before { 
+      content: ""; 
+      position: absolute; 
+      top: 0; 
+      left: 0; 
+      right: 0; 
+      bottom: 0; 
+      background-image: url('https://i.pinimg.com/1200x/80/5c/91/805c910a25152127de8930f8216ca95d.jpg'); 
+      background-size: cover; 
+      background-position: center; 
+      filter: blur(5px); 
+      z-index: -1; 
+    }
+
+    .left-panel > * { 
+      position: relative; 
+      z-index: 1; 
+    }
+
+    .left-panel h3 { 
+      margin-top: 0; 
+      font-size: 19.2px; 
+    }
+
+    .left-panel ul { 
+      list-style-type: none; 
+      padding: 0; 
+    }
+
+    .left-panel li { 
+      margin-bottom: 8px; 
+    }
+
+    .calendar { 
+      flex: 1; 
+      background-color: #ffffff; 
+      box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1); 
+      padding: 10px; 
+      display: flex; 
+      flex-direction: column; 
+    }
+
+    .calendar-header { 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      font-weight: bold; 
+      font-size: 16px; 
+      position: relative; 
+    }
+
+    .calendar-header h1 { 
+      margin: 0; 
+    }
+
+    .arrow { 
+      border: solid black; 
+      border-width: 0 4px 4px 0; 
+      display: inline-block; 
+      padding: 6px; 
+      cursor: pointer; 
+      font-size: 24px; 
+    }
+
+    .right { 
+      transform: rotate(-45deg); 
+    }
+
+    .left { 
+      transform: rotate(135deg); 
+    }
+
+    .arrow:hover { 
+      color: #ac8bb4; 
+    }
+
+    .arrow-container { 
+      margin-right: 10px; 
+    }
+
+    table { 
+      width: 100%; 
+      border-collapse: collapse; 
+      margin-top: 10px; 
+      height: 100%; 
+    }
+
+    th, td { 
+      width: 14.28%; 
+      padding: 6px; 
+      text-align: center; 
+      border: 1px solid #ddd; 
+      font-size: 14.4px; 
+      position: relative; 
+    }
+
+    th { 
+      background-color: #e7ceda; 
+      font-weight: normal; 
+    }
+
+    td { 
+      background-color: #fff7ee; 
+      cursor: pointer; 
+      position: relative; 
+    }
+
+    td:hover { 
+      background-color: #b2cfbc; 
+    }
+
+    td.active { 
+      background-color: #e7bce0; 
+      color: white; 
+    }
+
+    td img { 
+      width: 80%; 
+      height: 60%; 
+      object-fit: cover; 
+      position: absolute; 
+      bottom: 10px; 
+      left: 50%; 
+      transform: translateX(-50%); 
+      border-radius: 5px; 
+    }
+
+    td .date { 
+      position: absolute; 
+      top: 10px; 
+      left: 50%; 
+      transform: translateX(-50%); 
+      font-size: 19.2px; 
+      color: #333;
+      font-weight: 300; 
+    }
+
+    td .event { 
+      position: absolute; 
+      top: 30px; 
+      left: 50%; 
+      transform: translateX(-50%); 
+      font-size: 16px; 
+      color: #000000; 
+      font-weight: bold; 
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+      white-space: nowrap; 
+      overflow: hidden; 
+      text-overflow: ellipsis; 
+      width: 90%; 
+    }
+
+    .current-date { 
+      text-align: center; 
+      margin-top: 250px; 
+      margin-bottom: 40px; 
+    }
+
+    .current-date h2 { 
+      font-size: 48px; 
+      font-weight: bold; 
+      color: #333; 
+      margin: 0; 
+    }
+
+    .birthday-schedule { 
+      margin-top: 20px; 
+    }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="left-panel">
+      <div class="current-date">
+        <h2>Tuesday, October 21</h2>
+      </div>
+
+      <div class="birthday-schedule">
+        <h3></h3>
+        <ul>
+          <li></li>
+        </ul>
+      </div>
+
+      <div class="birthday-schedule">
+        <h3>Upcoming Event</h3>
+        <ul>
+          <li>February 14 - Valentine's Day</li>
+          <li>February 25 - EDSA Revolution Anniversary</li>          
+        </ul>
+      </div>
+    </div>
+
+    <div class="calendar">
+      <div class="calendar-header">
+        <span><h1>February 2025</h1></span>
+
+        <div class="arrow-container">
+          <a href="jan.html"><span class="arrow left"></span></a>
+          <a href="march.html"><span class="arrow right"></span></a>
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Sun</th>
+            <th>Mon</th>
+            <th>Tue</th>
+            <th>Wed</th>
+            <th>Thu</th>
+            <th>Fri</th>
+            <th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>10</td>
+            <td>11</td>
+            <td>12</td>
+            <td>13</td>
+            <td>14
+              <span class="date">14</span>
+              <span class="event">Valentine's Day</span>
+              <a href="images/Valentine's Day.webp" target="top"><img src="images/Valentine's Day.webp" alt="Valentine's Day">
+            </td>
+            <td>15</td>
+          </tr>
+          <tr>
+            <td>16</td>
+            <td>17</td>
+            <td>18</td>
+            <td>19</td>
+            <td>20</td>
+            <td>21</td>
+            <td>22</td>
+          </tr>
+          <tr>
+            <td>23</td>
+            <td>24</td>
+            <td>25
+              <span class="date">25</span>
+              <span class="event">EDSA Revolution Anniversary</span>
+              <a href="images/EDSA Revolution Anniversary.webp" target="top"><img src="images/EDSA Revolution Anniversary.webp" alt="EDSA Revolution Anniversary">
+            </td>
+            <td>26</td>
+            <td>27</td>
+            <td>28</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
